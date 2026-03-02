@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta de Endereço</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍 Consulta de Endereço</h1>
+        <p>Digite um CEP para buscar o endereço completo</p>
+
+        <div class="input-group">
+            <input type="text" id="cep" placeholder="CEP (apenas números)" maxlength="8">
+            <button onclick="buscarEndereco()">Buscar</button>
+        </div>
+
+        <div class="resultado" id="resultado">
+            <!-- Resultado da consulta aparecerá aqui -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
